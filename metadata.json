@@ -1,0 +1,6 @@
+{
+  "name": "Closed Circuit Simulator",
+  "description": "An interactive physics circuit simulator exploring closed circuits, diodes, Ohm's law, series connections, and transistor current amplification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
